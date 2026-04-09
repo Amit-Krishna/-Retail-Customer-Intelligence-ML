@@ -1,0 +1,24 @@
+# Data files (GitHub blocks files >100MB)
+*.csv
+*.xlsx
+*.zip
+
+# Python internal files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE specific files
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
