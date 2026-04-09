@@ -43,24 +43,6 @@ Based on cluster means, the customer base is divided into four strategic groups:
 
 ---
 
-## 🖼️ Visualizations
-
-### 1. Customer Clusters (Recency vs Frequency)
-Visualizes separation between high-frequency **Champions** and low-activity **Hibernating** segments.
-
-![Customer Clusters](https://github.com/placeholder-image-url.png)
-
-### 2. Feature Importance: Revenue Prediction
-Shows that **Frequency** is the strongest predictor of revenue.
-
-![Revenue Feature Importance](https://github.com/placeholder-image-url.png)
-
-### 3. Feature Importance: Churn Risk
-Highlights **Hibernating/Lost** as the strongest churn indicator.
-
-![Churn Feature Importance](https://github.com/placeholder-image-url.png)
-
----
 
 ## 🛠️ Technical Methodology
 
