@@ -4,6 +4,17 @@ This project transforms raw retail transaction data into actionable business int
 
 ---
 
+## 📂 Dataset Source
+The data used in this project is the **Online Retail Dataset** provided by the UCI Machine Learning Repository. It contains transactions occurring between 01/12/2010 and 09/12/2011 for a UK-based, non-store online retail business.
+
+*   **Dataset Link:** [UCI Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
+*   **How to use:** 
+    1. Download the dataset from the link above.
+    2. Convert or save the file as `retail.csv`.
+    3. Place the file in the root directory of this project before running the script.
+
+---
+
 ## 🚀 Project Performance
 
 - **Churn Prediction Accuracy:** 83.99% (Random Forest Classifier)  
